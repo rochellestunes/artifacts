@@ -1,0 +1,153 @@
+{
+    "course_id": "53744b72-4541-481e-bbc7-d71c4b678d60",
+    "course_name": "MERN Stack",
+    "audience": "Beginner",
+    "total_questions": 10,
+    "mcqs": [
+        {
+            "question_type": "concept_based",
+            "question": "What is the main idea of 'Introduction to Web Development'?",
+            "options": [
+                "A key concept explained in this section",
+                "An unrelated programming syntax rule",
+                "A hardware installation process",
+                "A network security protocol"
+            ],
+            "correct_answer": "A key concept explained in this section",
+            "difficulty": "easy",
+            "source_module": "Web Fundamentals and Development Environment",
+            "source_section": "Introduction to Web Development",
+            "explanation": "Web development is the process of creating websites and applications for the internet or intranet."
+        },
+        {
+            "question_type": "fill_in_the_blank",
+            "question": "Fill in the blank: Web ______ is the process of creating websites and applications for the internet or intranet.",
+            "options": [
+                "Database",
+                "Operating System",
+                "Framework",
+                "development"
+            ],
+            "correct_answer": "development",
+            "difficulty": "easy",
+            "source_module": "Web Fundamentals and Development Environment",
+            "source_section": "Introduction to Web Development"
+        },
+        {
+            "question_type": "concept_based",
+            "question": "What is the main idea of 'Understanding the MERN Stack'?",
+            "options": [
+                "A key concept explained in this section",
+                "An unrelated programming syntax rule",
+                "A hardware installation process",
+                "A network security protocol"
+            ],
+            "correct_answer": "A key concept explained in this section",
+            "difficulty": "easy",
+            "source_module": "Web Fundamentals and Development Environment",
+            "source_section": "Understanding the MERN Stack",
+            "explanation": "The MERN stack is a popular technology stack used for building modern web applications."
+        },
+        {
+            "question_type": "fill_in_the_blank",
+            "question": "Fill in the blank: The MERN ______ is a popular technology stack used for building modern web applications.",
+            "options": [
+                "stack",
+                "Compiler",
+                "Operating System",
+                "Function"
+            ],
+            "correct_answer": "stack",
+            "difficulty": "easy",
+            "source_module": "Web Fundamentals and Development Environment",
+            "source_section": "Understanding the MERN Stack"
+        },
+        {
+            "question_type": "concept_based",
+            "question": "What is the main idea of 'Setting Up a Development Environment'?",
+            "options": [
+                "A key concept explained in this section",
+                "An unrelated programming syntax rule",
+                "A hardware installation process",
+                "A network security protocol"
+            ],
+            "correct_answer": "A key concept explained in this section",
+            "difficulty": "easy",
+            "source_module": "Web Fundamentals and Development Environment",
+            "source_section": "Setting Up a Development Environment",
+            "explanation": "To start developing with the MERN stack, you need to set up your development environment."
+        },
+        {
+            "question_type": "fill_in_the_blank",
+            "question": "Fill in the blank: To ______ developing with the MERN stack, you need to set up your development environment.",
+            "options": [
+                "Browser",
+                "start",
+                "Function",
+                "Framework"
+            ],
+            "correct_answer": "start",
+            "difficulty": "easy",
+            "source_module": "Web Fundamentals and Development Environment",
+            "source_section": "Setting Up a Development Environment"
+        },
+        {
+            "question_type": "concept_based",
+            "question": "What is the main idea of 'Hands-On Practice: Setting Up Your Environment'?",
+            "options": [
+                "A key concept explained in this section",
+                "An unrelated programming syntax rule",
+                "A hardware installation process",
+                "A network security protocol"
+            ],
+            "correct_answer": "A key concept explained in this section",
+            "difficulty": "easy",
+            "source_module": "Web Fundamentals and Development Environment",
+            "source_section": "Hands-On Practice: Setting Up Your Environment",
+            "explanation": "Now that you have a basic understanding of the MERN stack and the components involved, it's time to set up your development environment."
+        },
+        {
+            "question_type": "fill_in_the_blank",
+            "question": "Fill in the blank: Now that you have a ______ understanding of the MERN stack and the components involved, it's time to set up your development environment.",
+            "options": [
+                "basic",
+                "Operating System",
+                "Network",
+                "Framework"
+            ],
+            "correct_answer": "basic",
+            "difficulty": "easy",
+            "source_module": "Web Fundamentals and Development Environment",
+            "source_section": "Hands-On Practice: Setting Up Your Environment"
+        },
+        {
+            "question_type": "concept_based",
+            "question": "What is the main idea of 'Recap and Next Steps'?",
+            "options": [
+                "A key concept explained in this section",
+                "An unrelated programming syntax rule",
+                "A hardware installation process",
+                "A network security protocol"
+            ],
+            "correct_answer": "A key concept explained in this section",
+            "difficulty": "easy",
+            "source_module": "Web Fundamentals and Development Environment",
+            "source_section": "Recap and Next Steps",
+            "explanation": "In this lesson, you have been introduced to the basics of web development and the MERN stack."
+        },
+        {
+            "question_type": "fill_in_the_blank",
+            "question": "Fill in the blank: In this ______, you have been introduced to the basics of web development and the MERN stack.",
+            "options": [
+                "Framework",
+                "lesson",
+                "Function",
+                "Database"
+            ],
+            "correct_answer": "lesson",
+            "difficulty": "easy",
+            "source_module": "Web Fundamentals and Development Environment",
+            "source_section": "Recap and Next Steps"
+        }
+    ]
+}

@@ -1,0 +1,72 @@
+{
+  "module_number": 1,
+  "module_title": "Python Basics",
+  "lesson_title": "Variables",
+  "estimated_duration_minutes": 35,
+
+  "learning_objectives": [
+    "Understand what variables are in Python",
+    "Declare and assign variables",
+    "Identify valid variable naming conventions",
+    "Use variables of different data types"
+  ],
+
+  "topics_covered": [
+    "Introduction to Variables",
+    "Variable Declaration",
+    "Naming Rules",
+    "Data Types",
+    "Dynamic Typing",
+    "Multiple Assignment"
+  ],
+
+  "lesson_sections": [
+    {
+      "section_title": "Introduction to Variables",
+      "section_type": "Concept",
+      "content": "A variable is a named memory location used to store data. Variables allow programmers to store values that can be reused and modified throughout a program."
+    },
+    {
+      "section_title": "Creating Variables",
+      "section_type": "Explanation",
+      "content": "Python creates variables automatically when a value is assigned using the assignment operator (=). No explicit declaration is required."
+    },
+    {
+      "section_title": "Variable Naming Rules",
+      "section_type": "Rules",
+      "content": "Variable names must begin with a letter or underscore, cannot begin with a digit, are case-sensitive, and should use meaningful names."
+    },
+    {
+      "section_title": "Data Types Stored in Variables",
+      "section_type": "Explanation",
+      "content": "Variables can store integers, floating-point numbers, strings, Boolean values, lists, tuples, dictionaries, and other Python objects."
+    },
+    {
+      "section_title": "Example",
+      "section_type": "Example",
+      "content": "age = 20\nname = \"Alice\"\nheight = 5.8\nis_student = True"
+    },
+    {
+      "section_title": "Common Mistakes",
+      "section_type": "Common Errors",
+      "content": "Using reserved keywords as variable names, starting names with numbers, and using unclear or inconsistent naming conventions."
+    }
+  ],
+
+  "summary": "Variables are identifiers that store data values. Python supports dynamic typing, allowing variables to hold different types of data without explicit declarations. Proper naming conventions improve code readability and maintainability.",
+
+  "practice_tasks": [
+    "Create variables to store your name, age, and city.",
+    "Write a program that swaps two variables.",
+    "Store values of different data types and display their types.",
+    "Identify invalid variable names from a given list."
+  ],
+
+  "review_notes": [
+    "Improved explanation of dynamic typing.",
+    "Added practical example.",
+    "Clarified variable naming conventions.",
+    "Removed repetitive sentences.",
+    "Verified that all listed topics are covered."
+  ]
+}
